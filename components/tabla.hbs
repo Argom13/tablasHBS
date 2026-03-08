@@ -1,0 +1,23 @@
+<section>
+    <div>
+        <table>
+            <thead>
+                <th>Deporte</th>
+                <th>Descripción</th>
+                <th>Requerimientos</th>
+                <th>Valoración</th>
+            </thead>
+
+            <tbody>
+                {{#each table_row}}
+                <tr>
+                    <td>{{deporte}}</td>
+                    <td>{{descripcion}}</td>
+                    <td>{{requerimientos}}</td>
+                    <td>{{valoracion}}</td>
+                </tr>
+                {{/each}}
+            </tbody>
+        </table>
+    </div>
+</section>
